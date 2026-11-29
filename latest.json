@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-28T23:23:05.989154+00:00",
+  "checked_at": "2026-11-29T00:23:05.989226+00:00",
   "commit": "6fb092a",
-  "data_bytes": 9215792,
-  "data_fetched_at": "2026-11-28T23:23:05.989154+00:00",
-  "data_sha256": "aab60d67e1c095026c01c36eb44fa6d9dd7443316a894f7bfab6a4272c18eb12",
+  "data_bytes": 9215791,
+  "data_fetched_at": "2026-11-29T00:23:05.989226+00:00",
+  "data_sha256": "979094493e7ea1c4839ecdef18a971138b91d0e7168a10d7ecbbfc713ef6b63a",
   "sections": 2318,
   "term": [
     "202740"
